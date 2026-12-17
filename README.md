@@ -38,7 +38,7 @@ Becoming harder to ignore with results
 
 ## 💻 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pandas,java,c,cpp,cs,php,html,css,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,java,c,cpp,cs,php,html,css,js,git,github,vscode" />
 </p>
 
 ---
